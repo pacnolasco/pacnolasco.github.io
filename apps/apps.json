@@ -1,0 +1,422 @@
+[
+  {
+    "slug": "book-quote-saver",
+    "title": "Book Quote Saver",
+    "shortDescription": "Snap book pages to extract, organize, and revisit your favorite quotes.",
+    "category": "Productivity & Tools",
+    "packageId": "com.pacnolasco.bookquotesaver",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/book-quote-saver/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.pacnolasco.bookquotesaver&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dbook-quote-saver",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "charge-cost",
+    "title": "ChargeCost: EV kWh Cost Log",
+    "shortDescription": "Calculate EV charging cost, kWh session duration, tariff savings & logs.",
+    "category": "Auto & Home",
+    "packageId": "com.pacnolasco.charge_cost",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/charge-cost/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.pacnolasco.charge_cost&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dcharge-cost",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "coffee-order-app",
+    "title": "Coffee: Mindful Brew Break",
+    "shortDescription": "Brew a virtual cup to curb caffeine cravings, save money & track daily breaks.",
+    "category": "Lifestyle & Health",
+    "packageId": "com.coffee.Coffee",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/coffee-order-app/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.coffee.Coffee&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dcoffee-order-app",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "color-picker-app",
+    "title": "Color Picker Studio",
+    "shortDescription": "Sample exact colors from photos, inspect harmonies, contrast & export palettes.",
+    "category": "Productivity & Tools",
+    "packageId": "com.pacnolasco.colorpicker",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/color-picker-app/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.pacnolasco.colorpicker&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dcolor-picker-app",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "compliment-generator",
+    "title": "Awesome Compliments: Daily Joy",
+    "shortDescription": "Minimalist daily compliments in 6 languages with card themes & custom notes.",
+    "category": "Lifestyle & Health",
+    "packageId": "com.complimentgenerator.app",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/compliment-generator/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.complimentgenerator.app&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dcompliment-generator",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "cotava",
+    "title": "Cotava: Construction Estimator",
+    "shortDescription": "Offline takeoff, BoQ, bid comparison & lien waivers. Pay once, own forever.",
+    "category": "Finance & Business",
+    "packageId": "com.cotava.cotava",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/cotava/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.cotava.cotava&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dcotava",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "deal-guard",
+    "title": "DealGuard: Scam & Deal Check",
+    "shortDescription": "Check store links & Black Friday deals from your Android Share Sheet.",
+    "category": "Finance & Shopping",
+    "packageId": "com.pacnolasco.deal_guard",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/deal-guard/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.pacnolasco.deal_guard&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Ddeal-guard",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "handshake-trainer",
+    "title": "Handshake Trainer",
+    "shortDescription": "Practice handshake cadence, timing, and steadiness with phone motion sensors.",
+    "category": "Productivity & Tools",
+    "packageId": "com.handshaketrainer.app",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/handshake-trainer/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.handshaketrainer.app&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dhandshake-trainer",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "jet-lag",
+    "title": "JetLag: Circadian Sleep Reset",
+    "shortDescription": "Plan timed sunlight, dark glasses & sleep shifts across travel time zones.",
+    "category": "Travel & Time",
+    "packageId": "com.pacnolasco.jet_lag",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/jet-lag/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.pacnolasco.jet_lag&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Djet-lag",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "lease-lens",
+    "title": "LeaseLens: True Rent & Deposit",
+    "shortDescription": "Calculate effective monthly rent, move-in walkthroughs & deposit risk.",
+    "category": "Finance & Shopping",
+    "packageId": "com.pacnolasco.lease_lens",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/lease-lens/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.pacnolasco.lease_lens&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dlease-lens",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "loan-calculator",
+    "title": "Loan Calculator & Debt Payoff",
+    "shortDescription": "Snowball & Avalanche debt payoff, loan health score, amortization & savings.",
+    "category": "Finance & Shopping",
+    "packageId": "com.pacnolasco.loanplanner",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/loan-calculator/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.pacnolasco.loanplanner&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dloan-calculator",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "med-dose",
+    "title": "MedDose: Syringe mL & Cooldown",
+    "shortDescription": "Weight-to-mL liquid dose reference calculator, cooldown timer & handoff log.",
+    "category": "Lifestyle & Health",
+    "packageId": "com.pacnolasco.med_dose",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/med-dose/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.pacnolasco.med_dose&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dmed-dose",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "morse-code-flashlight-app",
+    "title": "Morse Code Flashlight",
+    "shortDescription": "Send Morse code signals with your flashlight, screen flash, and audio.",
+    "category": "Productivity & Tools",
+    "packageId": "com.morsecode.flashlight.app",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/morse-code-flashlight-app/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.morsecode.flashlight.app&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dmorse-code-flashlight-app",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "msg-card",
+    "title": "MsgCard: Offline Code Cards",
+    "shortDescription": "Turn Prescription, Pickup & OTP SMS Texts Into Glanceable Code Cards",
+    "category": "Productivity & Tools",
+    "packageId": "com.nolasco.msgcard.msg_card",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/msg-card/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.nolasco.msgcard.msg_card&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dmsg-card",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "pace-craft",
+    "title": "PaceCraft: Run Pace & Splits",
+    "shortDescription": "Convert min/km & min/mi paces, generate race splits & plan track intervals.",
+    "category": "Lifestyle & Health",
+    "packageId": "com.pacnolasco.pace_craft",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/pace-craft/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.pacnolasco.pace_craft&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dpace-craft",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "pack-pilot",
+    "title": "PackPilot: Bag Weight & Lists",
+    "shortDescription": "Carry-on bag weight gauge, climate packing list builder & gate safety check.",
+    "category": "Travel & Time",
+    "packageId": "com.pacnolasco.pack_pilot",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/pack-pilot/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.pacnolasco.pack_pilot&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dpack-pilot",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "park-pin",
+    "title": "ParkPin: Car Spot & Meter Log",
+    "shortDescription": "Save your parking garage floor, pillar note, meter timer & stay history.",
+    "category": "Travel & Time",
+    "packageId": "com.pacnolasco.park_pin",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/park-pin/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.pacnolasco.park_pin&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dpark-pin",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "property-wishlist",
+    "title": "Property Wishlist & Scores",
+    "shortDescription": "Track dream home must-haves, score house tours & compare properties easily.",
+    "category": "Auto & Home",
+    "packageId": "com.propertywishlist.app",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/property-wishlist/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.propertywishlist.app&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dproperty-wishlist",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "recipe-scaler",
+    "title": "Recipe Scaler",
+    "shortDescription": "Paste any recipe and scale ingredient quantities for any serving size.",
+    "category": "Lifestyle & Health",
+    "packageId": "com.recipescaler.app",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/recipe-scaler/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.recipescaler.app&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Drecipe-scaler",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "right-left-helper",
+    "title": "Right Left Helper",
+    "shortDescription": "Master left & right with tilt sensor training, voice cues & reaction tracking.",
+    "category": "Productivity & Tools",
+    "packageId": "com.rightlefthelper.app",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/right-left-helper/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.rightlefthelper.app&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dright-left-helper",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "road-smoothness-measurer",
+    "title": "Road Smoothness",
+    "shortDescription": "Measure road quality and detect bumps in real time using your phone sensors.",
+    "category": "Auto & Home",
+    "packageId": "com.roadsmoothness.app",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/road-smoothness-measurer/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.roadsmoothness.app&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Droad-smoothness-measurer",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "shift-pulse",
+    "title": "ShiftPulse: Hours & Pay Log",
+    "shortDescription": "Track work shifts, unpaid breaks, overtime multipliers & CSV timesheets.",
+    "category": "Finance & Business",
+    "packageId": "com.pacnolasco.shift_pulse",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/shift-pulse/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.pacnolasco.shift_pulse&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dshift-pulse",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "split-snap",
+    "title": "SplitSnap: Fair Bill Splitter",
+    "shortDescription": "Split itemized dinner bills with proportional tax, tip & settle-up math.",
+    "category": "Finance & Shopping",
+    "packageId": "com.pacnolasco.split_snap",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/split-snap/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.pacnolasco.split_snap&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dsplit-snap",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "sub-audit",
+    "title": "SubAudit: Renewal & Trial Log",
+    "shortDescription": "Track recurring subscriptions, free trials, yearly spend & CSV audits.",
+    "category": "Finance & Shopping",
+    "packageId": "com.pacnolasco.sub_audit",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/sub-audit/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.pacnolasco.sub_audit&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dsub-audit",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "tire-psi",
+    "title": "TirePSI: Cold Pressure & Tread",
+    "shortDescription": "Adjust car tire PSI for ambient temperature, warm driving & tread check.",
+    "category": "Auto & Home",
+    "packageId": "com.pacnolasco.tire_psi",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/tire-psi/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.pacnolasco.tire_psi&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dtire-psi",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "unit-worth",
+    "title": "UnitWorth: Unit Price & Shrink",
+    "shortDescription": "Compare per-oz/g/ml grocery unit prices, spot shrinkflation & track savings.",
+    "category": "Finance & Shopping",
+    "packageId": "com.pacnolasco.unit_worth",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/unit-worth/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.pacnolasco.unit_worth&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dunit-worth",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "wall-grid",
+    "title": "WallGrid: Gallery Frame Math",
+    "shortDescription": "Calculate exact nail X/Y hook coordinates for level multi-frame gallery walls.",
+    "category": "Auto & Home",
+    "packageId": "com.pacnolasco.wall_grid",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/wall-grid/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.pacnolasco.wall_grid&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dwall-grid",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "warranty-vault",
+    "title": "WarrantyVault: Expiry & Vault",
+    "shortDescription": "Track warranty expiration dates, serial numbers & claim letter templates.",
+    "category": "Finance & Shopping",
+    "packageId": "com.pacnolasco.warranty_vault",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/warranty-vault/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.pacnolasco.warranty_vault&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dwarranty-vault",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "wedding-tables-organizer",
+    "title": "Wedding Tables: Seating Plan",
+    "shortDescription": "Plan your wedding tables, guest seating & floor plan. Export printable PDFs.",
+    "category": "Lifestyle & Health",
+    "packageId": "com.weddingtables.organizer",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/wedding-tables-organizer/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.weddingtables.organizer&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dwedding-tables-organizer",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  },
+  {
+    "slug": "zone-sync",
+    "title": "ZoneSync: Team Time Overlap",
+    "shortDescription": "Interactive 24-hour multi-timezone team overlap grid & meeting planner.",
+    "category": "Travel & Time",
+    "packageId": "com.pacnolasco.zone_sync",
+    "locales": [
+      "en-US"
+    ],
+    "pageUrl": "https://pacnolasco.github.io/apps/zone-sync/",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.pacnolasco.zone_sync&referrer=utm_source%3Dpacnolasco_github_io%26utm_medium%3Dwebsite%26utm_campaign%3Dzone-sync",
+    "hasFeatureGraphic": true,
+    "screenshotCount": 5
+  }
+]
