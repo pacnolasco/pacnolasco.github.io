@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy — Apps by Pedro Nolasco (pacnolasco)</title>
+  <style>
+    :root {
+      --bg-light: #f8fafc;
+      --bg-dark: #0f172a;
+      --surface-light: #ffffff;
+      --surface-dark: #1e293b;
+      --surface-alt-light: #f1f5f9;
+      --surface-alt-dark: #273449;
+      --text-light: #0f172a;
+      --text-dark: #f1f5f9;
+      --muted-light: #475569;
+      --muted-dark: #94a3b8;
+      --border-light: #cbd5e1;
+      --border-dark: #334155;
+      --accent-light: #0f766e;
+      --accent-dark: #2dd4bf;
+      --accent-soft-light: #ccfbf1;
+      --accent-soft-dark: #134e4a;
+
+      --bg: var(--bg-light);
+      --surface: var(--surface-light);
+      --surface-alt: var(--surface-alt-light);
+      --text: var(--text-light);
+      --muted: var(--muted-light);
+      --border: var(--border-light);
+      --accent: var(--accent-light);
+      --accent-soft: var(--accent-soft-light);
+
+      color-scheme: light dark;
+      accent-color: var(--accent);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: var(--bg-dark);
+        --surface: var(--surface-dark);
+        --surface-alt: var(--surface-alt-dark);
+        --text: var(--text-dark);
+        --muted: var(--muted-dark);
+        --border: var(--border-dark);
+        --accent: var(--accent-dark);
+        --accent-soft: var(--accent-soft-dark);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg: light-dark(var(--bg-light), var(--bg-dark));
+        --surface: light-dark(var(--surface-light), var(--surface-dark));
+        --surface-alt: light-dark(var(--surface-alt-light), var(--surface-alt-dark));
+        --text: light-dark(var(--text-light), var(--text-dark));
+        --muted: light-dark(var(--muted-light), var(--muted-dark));
+        --border: light-dark(var(--border-light), var(--border-dark));
+        --accent: light-dark(var(--accent-light), var(--accent-dark));
+        --accent-soft: light-dark(var(--accent-soft-light), var(--accent-soft-dark));
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+    }
+
+    .container {
+      max-inline-size: 68rem;
+      margin-inline: auto;
+      padding-inline: clamp(1rem, 3vw, 2rem);
+    }
+
+    header {
+      background-color: var(--surface);
+      border-block-end: 1px solid var(--border);
+      padding-block: 1.5rem;
+    }
+
+    header nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      list-style: none;
+      margin: 0.75rem 0 0;
+      padding: 0;
+      font-size: 0.95rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 0.2em;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    summary:focus-visible,
+    [tabindex="0"]:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      margin: 0.5rem 0 0;
+      color: var(--muted);
+    }
+
+    main {
+      padding-block: 2rem 3rem;
+    }
+
+    section {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      padding: clamp(1.1rem, 2.5vw, 1.75rem);
+      margin-block-end: 1.5rem;
+    }
+
+    h2 {
+      margin-block-start: 0;
+      font-size: 1.3rem;
+      line-height: 1.3;
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      margin-block: 1.25rem 0.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem;
+      margin-block: 1rem;
+    }
+
+    .filter-bar input[type="search"] {
+      flex: 1 1 16rem;
+      padding: 0.55rem 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: 0.5rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font: inherit;
+    }
+
+    .filter-count {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      max-inline-size: 100%;
+      container-type: inline-size;
+      border: 1px solid var(--border);
+      border-radius: 0.5rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      font-size: 0.92rem;
+    }
+
+    caption {
+      text-align: start;
+      padding: 0.75rem 1rem;
+      font-weight: 600;
+      background-color: var(--surface-alt);
+      border-block-end: 1px solid var(--border);
+    }
+
+    thead th {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 2;
+      background-color: var(--surface-alt);
+      text-align: start;
+      padding: 0.7rem 0.85rem;
+      border-block-end: 1px solid var(--border);
+    }
+
+    tbody th,
+    tbody td {
+      padding: 0.65rem 0.85rem;
+      border-block-end: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tbody th {
+      text-align: start;
+      font-weight: 600;
+      background-color: var(--surface);
+    }
+
+    tbody tr[hidden] {
+      display: none;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.86em;
+      background-color: var(--surface-alt);
+      padding: 0.1rem 0.35rem;
+      border-radius: 0.25rem;
+    }
+
+    @container (width < 640px) {
+      .table-wrapper {
+        max-block-size: none;
+        border: none;
+      }
+
+      table, thead, tbody, tr, th, td {
+        display: block;
+      }
+
+      thead {
+        display: none;
+      }
+
+      tr {
+        margin-block-end: 1rem;
+        border: 1px solid var(--border);
+        border-radius: 0.5rem;
+        overflow: hidden;
+      }
+
+      tbody th {
+        background-color: var(--surface-alt);
+        border-block-end: 1px solid var(--border);
+      }
+
+      tbody td {
+        border-block-end: 1px solid var(--border);
+      }
+
+      tbody td:last-child {
+        border-block-end: none;
+      }
+
+      table {
+        --label-2: "Package ID";
+        --label-3: "Monetization";
+        --label-4: "Storage & Permissions";
+      }
+
+      td:nth-child(2)::before {
+        content: var(--label-2) ": ";
+        font-weight: 600;
+      }
+
+      td:nth-child(3)::before {
+        content: var(--label-3) ": ";
+        font-weight: 600;
+      }
+
+      td:nth-child(4)::before {
+        content: var(--label-4) ": ";
+        font-weight: 600;
+      }
+    }
+
+    details {
+      border: 1px solid var(--border);
+      border-radius: 0.5rem;
+      padding: 0.75rem 1rem;
+      margin-block-start: 0.75rem;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    footer {
+      border-block-start: 1px solid var(--border);
+      padding-block: 1.5rem 2.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">
+        Covers all Android applications published by <strong>Pedro Nolasco (pacnolasco)</strong> &middot; Effective Date: <time datetime="2026-11-14">November 14, 2026</time>
+      </p>
+      <nav aria-label="Page sections">
+        <ul>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#apps">Covered Applications (30)</a></li>
+          <li><a href="#data-storage">Local Data Storage</a></li>
+          <li><a href="#third-party">Ads &amp; Play Billing</a></li>
+          <li><a href="#permissions">Device Permissions</a></li>
+          <li><a href="#security">Data Security</a></li>
+          <li><a href="#rights">Your Rights &amp; Deletion</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="overview">
+      <h2>1. Overview</h2>
+      <p>
+        This Privacy Policy explains how mobile applications developed and published by <strong>Pedro Nolasco</strong> (<code>pacnolasco</code>) handle information. Our apps are designed as local-first utility tools: we do <strong>not</strong> operate proprietary user-account servers, require registration, or sell your personal data.
+      </p>
+    </section>
+
+    <section id="apps">
+      <h2>2. Covered Applications</h2>
+      <p>
+        This policy applies to all 30 Android applications in the portfolio listed below.
+      </p>
+
+      <search>
+        <form class="filter-bar" id="app-filter-form">
+          <label for="app-search">Filter apps:</label>
+          <input type="search" id="app-search" name="q" placeholder="Search by app name or package ID (e.g. pack_pilot, AdMob)...">
+          <span class="filter-count" id="filter-count" aria-live="polite">Showing 30 of 30 apps</span>
+        </form>
+      </search>
+
+      <div tabindex="0" role="region" aria-labelledby="apps-table-caption" class="table-wrapper">
+        <table id="apps-table">
+          <caption id="apps-table-caption">Covered Applications, Package Identifiers, Monetization &amp; Data Scope</caption>
+          <thead>
+            <tr>
+              <th scope="col">App Name</th>
+              <th scope="col">Package ID</th>
+              <th scope="col">Monetization</th>
+              <th scope="col">Storage &amp; Permissions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Pack Pilot</th>
+              <td><code>com.pacnolasco.pack_pilot</code></td>
+              <td>Paid / No Ads</td>
+              <td>On-device storage only (packing lists &amp; weights); optional share</td>
+            </tr>
+            <tr>
+              <th scope="row">Park Pin</th>
+              <td><code>com.pacnolasco.park_pin</code></td>
+              <td>Free + AdMob</td>
+              <td>On-device storage only (spots, timers, logs); AdMob network access</td>
+            </tr>
+            <tr>
+              <th scope="row">Shift Pulse</th>
+              <td><code>com.pacnolasco.shift_pulse</code></td>
+              <td>Free + AdMob</td>
+              <td>On-device storage only (shifts, rates, exports); AdMob network access</td>
+            </tr>
+            <tr>
+              <th scope="row">Split Snap</th>
+              <td><code>com.pacnolasco.split_snap</code></td>
+              <td>Free + AdMob</td>
+              <td>On-device storage only (bill splits); AdMob network access</td>
+            </tr>
+            <tr>
+              <th scope="row">Sub Audit</th>
+              <td><code>com.pacnolasco.sub_audit</code></td>
+              <td>Free + AdMob</td>
+              <td>On-device storage only (subscriptions &amp; trials); AdMob network access</td>
+            </tr>
+            <tr>
+              <th scope="row">Unit Worth</th>
+              <td><code>com.pacnolasco.unit_worth</code></td>
+              <td>Free + AdMob</td>
+              <td>On-device storage only (unit price history); AdMob network access</td>
+            </tr>
+            <tr>
+              <th scope="row">Lease Lens</th>
+              <td><code>com.pacnolasco.lease_lens</code></td>
+              <td>Paid / No Ads</td>
+              <td>On-device storage only (rent &amp; deposit logs); optional share</td>
+            </tr>
+            <tr>
+              <th scope="row">Med Dose</th>
+              <td><code>com.pacnolasco.med_dose</code></td>
+              <td>Free + AdMob</td>
+              <td>On-device storage only (caregiver dosing logs); AdMob network access</td>
+            </tr>
+            <tr>
+              <th scope="row">Pace Craft</th>
+              <td><code>com.pacnolasco.pace_craft</code></td>
+              <td>Free + AdMob</td>
+              <td>On-device storage only (pace &amp; split plans); AdMob network access</td>
+            </tr>
+            <tr>
+              <th scope="row">Warranty Vault</th>
+              <td><code>com.pacnolasco.warranty_vault</code></td>
+              <td>Paid / No Ads</td>
+              <td>On-device storage only (serials &amp; return dates); optional share</td>
+            </tr>
+            <tr>
+              <th scope="row">Charge Cost</th>
+              <td><code>com.pacnolasco.charge_cost</code></td>
+              <td>Free + AdMob</td>
+              <td>On-device storage only (EV charging logs); AdMob network access</td>
+            </tr>
+            <tr>
+              <th scope="row">Jet Lag</th>
+              <td><code>com.pacnolasco.jet_lag</code></td>
+              <td>Paid / No Ads</td>
+              <td>On-device storage only (flight &amp; reset plans); optional share</td>
+            </tr>
+            <tr>
+              <th scope="row">Zone Sync</th>
+              <td><code>com.pacnolasco.zone_sync</code></td>
+              <td>Paid / No Ads</td>
+              <td>On-device storage only (team timezones); optional share</td>
+            </tr>
+            <tr>
+              <th scope="row">Tire PSI</th>
+              <td><code>com.pacnolasco.tire_psi</code></td>
+              <td>Paid / No Ads</td>
+              <td>On-device storage only (vehicle PSI profiles); optional share</td>
+            </tr>
+            <tr>
+              <th scope="row">Wall Grid</th>
+              <td><code>com.pacnolasco.wall_grid</code></td>
+              <td>Paid / No Ads</td>
+              <td>On-device storage only (frame layouts); optional share</td>
+            </tr>
+            <tr>
+              <th scope="row">Book Quote Saver</th>
+              <td><code>com.pacnolasco.bookquotesaver</code></td>
+              <td>Free + AdMob</td>
+              <td>On-device DB &amp; files; Camera / Photo picker used locally</td>
+            </tr>
+            <tr>
+              <th scope="row">Coffee</th>
+              <td><code>com.coffee.Coffee</code></td>
+              <td>Free + AdMob</td>
+              <td>On-device storage only; AdMob</td>
+            </tr>
+            <tr>
+              <th scope="row">Color Picker</th>
+              <td><code>com.pacnolasco.colorpicker</code></td>
+              <td>Free + AdMob</td>
+              <td>On-device storage; Photo picker used locally; AdMob</td>
+            </tr>
+            <tr>
+              <th scope="row">Awesome Compliments</th>
+              <td><code>com.complimentgenerator.app</code></td>
+              <td>Free + AdMob</td>
+              <td>On-device storage; optional share; AdMob</td>
+            </tr>
+            <tr>
+              <th scope="row">Cotava</th>
+              <td><code>com.cotava.cotava</code></td>
+              <td>No Ads</td>
+              <td>On-device storage; Camera &amp; local storage used on-device; optional share</td>
+            </tr>
+            <tr>
+              <th scope="row">DealGuard</th>
+              <td><code>com.pacnolasco.deal_guard</code></td>
+              <td>Free + AdMob</td>
+              <td>On-device storage; external links &amp; share; AdMob</td>
+            </tr>
+            <tr>
+              <th scope="row">Handshake Trainer</th>
+              <td><code>com.handshaketrainer.app</code></td>
+              <td>No Ads</td>
+              <td>On-device storage; device vibration/motion feedback only</td>
+            </tr>
+            <tr>
+              <th scope="row">Loan Calculator &amp; Debt Payoff</th>
+              <td><code>com.pacnolasco.loanplanner</code></td>
+              <td>Free + AdMob</td>
+              <td>On-device storage only; AdMob</td>
+            </tr>
+            <tr>
+              <th scope="row">Morse Code Flashlight</th>
+              <td><code>com.morsecode.flashlight.app</code></td>
+              <td>Free + AdMob</td>
+              <td>On-device storage; device flashlight control; AdMob</td>
+            </tr>
+            <tr>
+              <th scope="row">MsgCard</th>
+              <td><code>com.nolasco.msgcard.msg_card</code></td>
+              <td>No Ads</td>
+              <td>On-device storage; SMS permissions processed strictly on-device</td>
+            </tr>
+            <tr>
+              <th scope="row">Property Wishlist</th>
+              <td><code>com.propertywishlist.app</code></td>
+              <td>Free + AdMob</td>
+              <td>On-device storage; optional share; AdMob</td>
+            </tr>
+            <tr>
+              <th scope="row">Recipe Scaler</th>
+              <td><code>com.recipescaler.app</code></td>
+              <td>Free + AdMob</td>
+              <td>On-device storage only; AdMob</td>
+            </tr>
+            <tr>
+              <th scope="row">Right Left Helper</th>
+              <td><code>com.rightlefthelper.app</code></td>
+              <td>Free + AdMob</td>
+              <td>On-device storage only; AdMob</td>
+            </tr>
+            <tr>
+              <th scope="row">Road Smoothness</th>
+              <td><code>com.roadsmoothness.app</code></td>
+              <td>Free + AdMob</td>
+              <td>On-device storage; motion sensor sampling on-device; AdMob</td>
+            </tr>
+            <tr>
+              <th scope="row">Wedding Tables Organizer</th>
+              <td><code>com.weddingtables.organizer</code></td>
+              <td>No Ads</td>
+              <td>On-device storage; local file/image picker for guest &amp; table layouts</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="data-storage">
+      <h2>3. Information You Enter &amp; Local Storage</h2>
+      <p>
+        Data you enter into our apps (such as packing lists, shift logs, receipts, medication schedules, vehicle profiles, quotes, or saved calculations) is stored <strong>locally on your device</strong> using standard Android app storage (<code>SharedPreferences</code>, <code>Hive</code>, <code>SQLite</code>, or app-private files). We do not transmit or back up this user-entered content to developer-controlled servers.
+      </p>
+      <p>
+        When you use an app's export or share button, data is handed off strictly to the Android share sheet or target app you choose.
+      </p>
+    </section>
+
+    <section id="third-party">
+      <h2>4. Third-Party Services (Google AdMob &amp; Google Play Billing)</h2>
+      <h3>Ad-Supported Applications</h3>
+      <p>
+        Apps marked <strong>Free + AdMob</strong> above use <strong>Google AdMob</strong> to display banner or standard advertisements. Google AdMob may automatically collect and process device identifiers (such as the Google Advertising ID), IP address (for approximate region/country), app interaction metrics, and crash/diagnostic signals to serve, measure, and cap ads, and to prevent fraud.
+      </p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a></li>
+      </ul>
+      <p>
+        You can reset or limit ad personalization in your Android device settings under <strong>Settings &rarr; Google &rarr; Ads</strong> (or <strong>Privacy &rarr; Ads</strong> depending on Android version). Where required by regional law (such as the EEA or UK), consent prompts are presented before personalized ads are served.
+      </p>
+
+      <h3>Paid Apps &amp; In-App Purchases</h3>
+      <p>
+        Paid apps and optional Pro upgrades are processed exclusively through <strong>Google Play Billing</strong>. We do not receive or store your credit card, bank, or billing credentials.
+      </p>
+    </section>
+
+    <section id="permissions">
+      <h2>5. App-Specific Device Permissions</h2>
+      <p>
+        Most apps in this portfolio request only minimal network permissions (for AdMob, where applicable) or no sensitive permissions at all. Where specific apps request hardware or system permissions, they are used strictly on-device:
+      </p>
+      <ul>
+        <li><strong>Camera &amp; Photos / Media Storage</strong> (<em>Book Quote Saver, Color Picker, Cotava, Wedding Tables Organizer</em>): Used only when you capture or select an image or file inside the app. Media stays on your device unless you choose to share it.</li>
+        <li><strong>SMS Permissions</strong> (<em>MsgCard</em>): Used solely on-device to read and display incoming SMS messages in card format. SMS contents are never uploaded, shared, or transmitted to any external server.</li>
+        <li><strong>Flashlight / Vibration / Motion Sensors</strong> (<em>Morse Code Flashlight, Handshake Trainer, Road Smoothness</em>): Used in real time on-device to drive the requested utility feature; sensor readings are not transmitted off-device.</li>
+      </ul>
+    </section>
+
+    <section id="security">
+      <h2>6. Data Security</h2>
+      <p>
+        All user-entered content is stored inside Android's application-private storage sandbox and is never uploaded to developer-owned servers. Any network communication performed by third-party SDKs (such as Google AdMob or Google Play Services) is encrypted in transit over HTTPS/TLS. We do not sell your personal information.
+      </p>
+    </section>
+
+    <section id="rights">
+      <h2>7. Children's Privacy, Retention &amp; Deletion</h2>
+      <p>
+        <strong>Children's Privacy:</strong> Our apps are general utility tools and are not directed to children under 13 (or the equivalent minimum age in your jurisdiction). We do not knowingly collect personal information from children.
+      </p>
+      <p>
+        <strong>Data Retention &amp; Deletion:</strong> Because your app records live locally on your device, you retain full control. You can delete individual entries inside each app, or permanently erase all locally stored data at any time by clearing the app's storage in Android Settings or uninstalling the application.
+      </p>
+
+      <details>
+        <summary>Regional Privacy Rights (GDPR / UK GDPR / CCPA)</summary>
+        <p>
+          Depending on where you live, you may have rights to access, correct, or delete personal data or object to/restrict certain processing. Because we do not maintain user accounts or remote databases of your app inputs, requests related to locally stored data can be fulfilled directly on your device, and advertising preferences can be managed via your Android Ad Settings or Google's Ad Settings. You may also contact us at <a href="mailto:pacnolasco.products@gmail.com">pacnolasco.products@gmail.com</a> for assistance.
+        </p>
+      </details>
+    </section>
+
+    <section id="contact">
+      <h2>8. Changes &amp; Contact Us</h2>
+      <p>
+        We may update this Privacy Policy from time to time as apps are added or updated. Any changes will be posted on this page with an updated effective date.
+      </p>
+      <p>
+        If you have questions about this Privacy Policy or any app listed above, contact:
+      </p>
+      <ul>
+        <li><strong>Developer:</strong> Pedro Nolasco (<code>pacnolasco</code>)</li>
+        <li><strong>Email:</strong> <a href="mailto:pacnolasco.products@gmail.com">pacnolasco.products@gmail.com</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2026 Pedro Nolasco (<code>pacnolasco</code>). All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    const searchInput = document.getElementById("app-search");
+    const filterForm = document.getElementById("app-filter-form");
+    const rows = Array.from(document.querySelectorAll("#apps-table tbody tr"));
+    const countLabel = document.getElementById("filter-count");
+
+    const applyFilter = () => {
+      const term = searchInput.value.trim().toLowerCase();
+      let visible = 0;
+
+      for (const row of rows) {
+        const match = term === "" || row.textContent.toLowerCase().includes(term);
+        row.hidden = !match;
+        if (match) visible += 1;
+      }
+
+      countLabel.textContent = `Showing ${visible} of ${rows.length} apps`;
+    };
+
+    filterForm.addEventListener("submit", (event) => event.preventDefault());
+    searchInput.addEventListener("input", applyFilter);
+  </script>
+</body>
+</html>
