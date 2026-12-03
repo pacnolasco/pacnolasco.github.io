@@ -1288,9 +1288,13 @@ def main() -> int:
     write_seo_feeds(prepared_apps, site_root)
     update_root_index(prepared_apps, site_root)
 
+    privacy_src = apps_root / "privacy-policy.html"
+    if privacy_src.is_file():
+        shutil.copy2(privacy_src, site_root / "privacy-policy.html")
+
     print(
         f"Generated {len(prepared_apps)} app pages at {apps_out}, "
-        f"plus sitemap.xml, robots.txt, and feed.xml."
+        f"plus sitemap.xml, robots.txt, feed.xml, and privacy-policy.html."
     )
     return 0
 
